@@ -1,0 +1,7 @@
+{
+  "name": "CineAsset AI Studio",
+  "description": "A professional video editing companion extension for generating assets, finding green screens, and creating AI voiceovers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
